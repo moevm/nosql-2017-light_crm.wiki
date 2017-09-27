@@ -1,6 +1,6 @@
-# Installation via Package Manager
+### Installation via Package Manager
 
-# Packages for Ubuntu 17.04:
+### Packages for Ubuntu 17.04:
 
 First add the repository key to apt like this:
 
@@ -16,7 +16,7 @@ sudo apt-get update
 sudo apt-get install arangodb3=3.2.4
 ```
 
-# Packages for Ubuntu 16.04:
+### Packages for Ubuntu 16.04:
 
 First add the repository key to apt like this:
 
