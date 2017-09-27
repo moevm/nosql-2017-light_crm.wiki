@@ -1,5 +1,7 @@
 Installation via Package Manager
+
 Packages for Ubuntu 17.04:
+
 First add the repository key to apt like this:
 
 ```{r, engine='bash', count_lines}
@@ -15,6 +17,7 @@ sudo apt-get install arangodb3=3.2.4
 ```
 
 Packages for Ubuntu 16.04:
+
 First add the repository key to apt like this:
 
 ```{r, engine='bash', count_lines}
