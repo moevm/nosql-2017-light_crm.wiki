@@ -59,6 +59,7 @@ require("@arangodb/users").grantDatabase("user", "_system", "rw");
             <version>4.2.2</version>
         </dependency>
 ```
+### Database entry:
 Initialize builder with your credentials:
 ```{r, engine='kotlin', count_lines}
 var arangoDB = ArangoDB.Builder().user("foo").password("bar").build();
