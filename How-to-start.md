@@ -33,9 +33,10 @@ sudo apt-get update
 sudo apt-get install arangodb3=3.2.4
 ```
 
-### Packages for Ubuntu 16.04:
+### Packages for Ubuntu 14.04:
 Use actual system version, u outdated bastard
 
+### ArangoShell:
 Run ArangoShell:
 
 ```{r, engine='bash', count_lines}
