@@ -53,11 +53,11 @@ require("@arangodb/users").grantDatabase("user", "_system", "rw");
 ```
 ### Maven dependencies:
 ```{r, engine='xml', count_lines}
-        <dependency>
-            <groupId>com.arangodb</groupId>
-            <artifactId>arangodb-java-driver</artifactId>
-            <version>4.2.2</version>
-        </dependency>
+<dependency>
+    <groupId>com.arangodb</groupId>
+    <artifactId>arangodb-java-driver</artifactId>
+    <version>4.2.2</version>
+</dependency>
 ```
 ### Database entry:
 Initialize builder with your credentials:
