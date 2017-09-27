@@ -33,8 +33,18 @@ sudo apt-get update
 sudo apt-get install arangodb3=3.2.4
 ```
 
-Run arangosh:
+
+Run ArangoShell:
 
 ```{r, engine='bash', count_lines}
-$ arangosh
+arangosh
+```
+
+Create new user:
+```{r, engine='bash', count_lines}
+require("@arangodb/users").save("user", "password");
+```
+Grant permissions for "_system" database (root):
+```{r, engine='bash', count_lines}
+require("@arangodb/users").grantDatabase("user", "_system", "rw");
 ```
