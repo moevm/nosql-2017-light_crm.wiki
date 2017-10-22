@@ -1,0 +1,5 @@
+![](https://github.com/moevm/nosql-2017-light_crm/blob/master/UI%20Prototypes/Page1.png)
+![](https://github.com/moevm/nosql-2017-light_crm/blob/master/UI%20Prototypes/Page2.png)
+![](https://github.com/moevm/nosql-2017-light_crm/blob/master/UI%20Prototypes/Page3.png)
+![](https://github.com/moevm/nosql-2017-light_crm/blob/master/UI%20Prototypes/Page4.png)
+![](https://github.com/moevm/nosql-2017-light_crm/blob/master/UI%20Prototypes/UI.jpg)
