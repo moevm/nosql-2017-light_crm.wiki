@@ -1,0 +1,52 @@
+## SQL модель  
+На примере СУБД Access.  
+  
+**Таблицы:**   
+![](http://s11.radikal.ru/i183/1710/d0/8e5dd515d3ee.png)  
+  
+**Пример данных:**  
+![](http://s019.radikal.ru/i603/1710/60/55961e087540.png)
+![](http://s04.radikal.ru/i177/1710/86/0c444f6b3b4d.png)  
+
+**Запросы:**  
+* Возраст пользователей  
+`SELECT Round((Date()-[users].[birthday])/365,0) AS Age, Count(users.id) AS Total, Round(Count(Age)/(SELECT Count(*) FROM users),2) AS Total_per
+FROM users
+GROUP BY Round((Date()-[users].[birthday])/365,0);`  
+![](http://s018.radikal.ru/i524/1710/28/ac5ee658f22e.png)  
+  
+* Браузер  
+`SELECT visitors.browser, Count(visitors.browser) AS Total, Round(Count([visitors].[browser])/(SELECT Count(*) FROM visitors),2) AS Total_per
+FROM visitors
+GROUP BY visitors.browser;`  
+![](http://s019.radikal.ru/i633/1710/2c/b50122608ff9.png)  
+  
+* Регистрации/день  
+`SELECT DateValue([users].[registration_date]) AS [Date], Count(users.registration_date) AS Total
+FROM users
+GROUP BY DateValue([users].[registration_date]);`  
+![](http://s018.radikal.ru/i502/1710/8e/0e247662d90e.png)  
+  
+* Регистрации/месяц  
+`SELECT Month([users].[registration_date]) AS [Month], Year([users].[registration_date]) AS [Year], Count(users.id) AS Total
+FROM users
+GROUP BY Month([users].[registration_date]), Year([users].[registration_date]);`  
+![](http://s41.radikal.ru/i094/1710/50/48373846ce63.png)  
+  
+* Пол  
+`SELECT users.sex, Count(users.sex) AS Total, Round(Count(users.sex)/(SELECT Count(*) FROM users),2) AS Total_per
+FROM users
+GROUP BY users.sex;`  
+![](http://s019.radikal.ru/i630/1710/78/f88159212d0f.png)  
+  
+* Посетители/день  
+`SELECT DateValue([visitors].[visit]) AS [Date], Count(visitors.user_id) AS Total
+FROM visitors
+GROUP BY DateValue([visitors].[visit]);`  
+![](http://s018.radikal.ru/i510/1710/e5/33c7f74b8752.png)  
+  
+* Посетители/месяц  
+`SELECT Month([visitors].[visit]) AS [Month], Year([visitors].[visit]) AS [Year], Count(visitors.user_id) AS Total
+FROM visitors
+GROUP BY Month([visitors].[visit]), Year([visitors].[visit]);`  
+![](http://s014.radikal.ru/i326/1710/f9/80ae59ff90ca.png)
