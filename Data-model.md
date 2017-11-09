@@ -13,7 +13,7 @@
 | id (integer)      | User id              |
 | username (string) |  nickname            |
 | sex (string)      |  sex                 |
-| birthday (integer)  birthday             |
+| birthday (integer)| birthday             |
 | registration_date (integer) | Date of registration |
 
 
