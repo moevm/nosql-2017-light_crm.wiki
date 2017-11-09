@@ -13,8 +13,8 @@
 | id (integer)      | User id              |
 | username (string) |  nickname            |
 | sex (string)      |  sex                 |
-| birthday (array)| birthday             |
-| registration_date (array) | Date of registration |
+| birthday (date)| birthday             |
+| registration_date (date) | Date of registration |
 
 
 Коллекция Visitors хранит все данные о людях в следующей форме:
@@ -23,7 +23,7 @@
 |-------------------|-----------------------|
 | num (integer)     | User daily number     |
 | user_id (integer) | User id               |
-| visit (array)   | Visit's time and date |
+| visit (date)   | Visit's time and date |
 | browser (string)  | Browser type          |
 
 Коллекция Site хранит основные данные о сайте в следующей форме:
@@ -35,24 +35,25 @@
 | hosting (string)      | Site hosting     |
 | ip_address (string)   | Site IP          |
 | site_descr (string)   | Site description |
+| site_logo (string)    | Site logo url    |
 
 ### Оценка удельного объема информации, хранимой в модели 
 
 
-Для 1-го объекта "User" - 70 байт (в среднем):
+Для 1-го объекта "User" - 64 байт (в среднем):
 
 id (integer) - Integer, 8 байт; 
 username (string) - В среднем, 10 символов - 10 байт; 
 sex (string) - 4-6 байт;
-birthday (array) - Integer*3, 24 байт;
-registration_date (array) - Integer*3, 24 байт;
+birthday (date) - 20 байт;
+registration_date (date) - 20 байт;
 
 
-Для 1-го объекта "Visitor" - 66 байт (в среднем):
+Для 1-го объекта "Visitor" - 46 байт (в среднем):
 
 num (integer) - Integer, 8 байт;  
 user_id (integer) - Integer, 8 байт;  
-visit (array) - Integer*5, 40 байт;
+visit (date) - 20 байт;
 browser (string) - В среднем, 10 символов - 10 байт;
 
 ### Запросы к модели, с помощью которых реализуются сценарии использования
