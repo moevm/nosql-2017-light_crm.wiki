@@ -1,3 +1,31 @@
+## Нереляционная модель данных 
+
+### Графическое представление
+
+### Описание назначений коллекций, типов данных и сущностей
+
+В рамках данной реализации предусмотрено использование 2-х коллекций:  Users, Visitors;
+
+Коллекция Users хранит все данные о людях в следующей форме:
+
+| Object            | Description          |
+|-------------------|----------------------|
+| id (integer)      | User id              |
+| username (string) |  nickname            |
+| sex (string)      |  sex                 |
+| birthday (integer)  birthday             |
+| registration_date (integer) | Date of registration |
+
+
+Коллекция Visitors хранит все данные о людях в следующей форме:
+
+| Object            | description           |
+|-------------------|-----------------------|
+| num (integer)     | User daily number     |
+| user_id (integer) | User id               |
+| visit (integer)   | Visit's time and date |
+| browser (string)  | Browser type          |
+
 ## SQL модель  
 На примере СУБД Access.  
   
