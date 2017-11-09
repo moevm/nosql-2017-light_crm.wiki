@@ -58,6 +58,45 @@ browser (string) - В среднем, 10 символов - 10 байт;
 
 ### Запросы к модели, с помощью которых реализуются сценарии использования
 
+* Возраст пользователей:
+
+    FOR user IN Users
+        RETURN CONCAT(user.name, "'s age is ", user.age)
+
+* Браузер:
+
+    FOR user IN Users
+        COLLECT WITH COUNT INTO length browser = user.browser
+        RETURN CONCAT(browser, ", count - ", length)
+
+* Регистрации/день:
+
+    FOR user IN Users
+        COLLECT WITH COUNT INTO length registration_date = user.registration_date
+        RETURN CONCAT(registration_date, ", count - ", length)
+
+* Регистрации/месяц:
+
+    FOR user IN Users
+        COLLECT WITH COUNT INTO length registration_date = DATE_MONTH(user.registration_date)
+        RETURN CONCAT(registration_date, ", year - ", DATE_YEAR(user.registration_date), ", count - ", length) 
+* Пол:
+   
+    FOR user IN Users
+        COLLECT WITH COUNT INTO length sex = user.sex
+        RETURN CONCAT(sex, ", count - ", length)   
+
+* Посетители/день:
+
+    FOR visitor IN Visitors
+        COLLECT WITH COUNT INTO length visit = visitor.visit
+        RETURN CONCAT(visit, ", count - ", length)
+
+* Посетители/месяц:
+
+    FOR visitor IN Visitors
+        COLLECT WITH COUNT INTO length visit = DATE_MONTH(visitor.visit)
+        RETURN CONCAT(visit, ", year - ", DATE_YEAR(visitor.visit), ", count - ", length)
 
 ## SQL модель  
 На примере СУБД Access.  
