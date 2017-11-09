@@ -62,13 +62,16 @@ browser (string) - В среднем, 10 символов - 10 байт;
 
 `
     FOR user IN Users  
+
         RETURN CONCAT(user.name, "'s age is ", user.age)  
 `
 * Браузер:
 
 `
     FOR user IN Users  
+
         COLLECT WITH COUNT INTO length browser = user.browser  
+
         RETURN CONCAT(browser, ", count - ", length)  
 `
 * Регистрации/день:
