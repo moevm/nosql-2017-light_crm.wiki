@@ -13,8 +13,8 @@
 | id (integer)      | User id              |
 | username (string) |  nickname            |
 | sex (string)      |  sex                 |
-| birthday (integer)| birthday             |
-| registration_date (integer) | Date of registration |
+| birthday (array)| birthday             |
+| registration_date (array) | Date of registration |
 
 
 Коллекция Visitors хранит все данные о людях в следующей форме:
@@ -23,8 +23,33 @@
 |-------------------|-----------------------|
 | num (integer)     | User daily number     |
 | user_id (integer) | User id               |
-| visit (integer)   | Visit's time and date |
+| visit (array)   | Visit's time and date |
 | browser (string)  | Browser type          |
+
+
+### Оценка удельного объема информации, хранимой в модели 
+
+
+Для 1-го объекта "User" - 70 байт (в среднем):
+
+id (integer) - Integer, 8 байт; 
+
+username (string) - В среднем, 10 символов - 10 байт; 
+
+sex (string) - 4-6 байт;
+
+birthday (array) - Integer*3, 24 байт;
+
+registration_date (array) - Integer*3, 24 байт;
+
+
+Для 1-го объекта "Visitor" - 66 байт (в среднем):
+
+num (integer) - Integer, 8 байт;  
+user_id (integer) - Integer, 8 байт;  
+visit (array) - Integer*5, 40 байт;
+browser (string) - В среднем, 10 символов - 10 байт;
+
 
 ## SQL модель  
 На примере СУБД Access.  
