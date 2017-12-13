@@ -1,7 +1,7 @@
 ## Нереляционная модель данных 
 
 ### Графическое представление
-
+![](http://www.picshare.ru/view/8388591/)
 ### Описание назначений коллекций, типов данных и сущностей
 
 В рамках данной реализации предусмотрено использование 3-х коллекций:  Users, Visitors, Site;
@@ -10,7 +10,7 @@
 
 | Object            | Description          |
 |-------------------|----------------------|
-| id (integer)      | User id              |
+| _key (string)     | User id              |
 | username (string) |  nickname            |
 | sex (string)      |  sex                 |
 | birthday (date)| birthday             |
@@ -21,7 +21,7 @@
 
 | Object            | description           |
 |-------------------|-----------------------|
-| num (integer)     | User daily number     |
+| _key (string)     | User daily number     |
 | user_id (integer) | User id               |
 | visit (date)   | Visit's time and date |
 | browser (string)  | Browser type          |
@@ -30,6 +30,7 @@
 
 | Object                | Description      |
 |-----------------------|------------------|
+| _key(string)          | Site name        |
 | site_name (string)    | Site name        |
 | site_address (string) | Site address     |
 | hosting (string)      | Site hosting     |
@@ -42,7 +43,7 @@
 
 Для 1-го объекта "User" - 64 байт (в среднем):
 
-id (integer) - Integer, 8 байт; 
+_key (string) - 6-8 байт; 
 username (string) - В среднем, 10 символов - 10 байт; 
 sex (string) - 4-6 байт;
 birthday (date) - 20 байт;
@@ -51,7 +52,7 @@ registration_date (date) - 20 байт;
 
 Для 1-го объекта "Visitor" - 46 байт (в среднем):
 
-num (integer) - Integer, 8 байт;  
+_key(string) - string, 6-8 байт;  
 user_id (integer) - Integer, 8 байт;  
 visit (date) - 20 байт;
 browser (string) - В среднем, 10 символов - 10 байт;
