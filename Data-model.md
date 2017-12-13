@@ -41,21 +41,21 @@
 ### Оценка удельного объема информации, хранимой в модели 
 
 
-Для 1-го объекта "User" - 64 байт (в среднем):
+Для 1-го объекта "User" - 64 байт (в среднем):  
 
-_key (string) - 6-8 байт; 
-username (string) - В среднем, 10 символов - 10 байт; 
-sex (string) - 4-6 байт;
-birthday (date) - 20 байт;
-registration_date (date) - 20 байт;
+_key (string) - 6-8 байт;   
+username (string) - В среднем, 10 символов - 10 байт;   
+sex (string) - 4-6 байт;  
+birthday (date) - 20 байт;   
+registration_date (date) - 20 байт;  
 
 
 Для 1-го объекта "Visitor" - 46 байт (в среднем):
 
-_key(string) - string, 6-8 байт;  
+_key(string) - string, 6-8 байт;   
 user_id (integer) - Integer, 8 байт;  
-visit (date) - 20 байт;
-browser (string) - В среднем, 10 символов - 10 байт;
+visit (date) - 20 байт;  
+browser (string) - В среднем, 10 символов - 10 байт;  
 
 ### Запросы к модели, с помощью которых реализуются сценарии использования
 
